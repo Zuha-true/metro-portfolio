@@ -1,0 +1,11 @@
+node_modules
+dist
+*.blend1
+blender/metro-full.glb
+
+# Local only
+admin
+admin.html
+reference-images
+.env*
+.vercel
